@@ -1,0 +1,6 @@
+Pedro;Pedro
+jaqueline;1820
+pett;182006
+PEDRO;PEDRO
+1;1
+pedro;pedro
